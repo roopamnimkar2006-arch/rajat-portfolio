@@ -1,0 +1,11 @@
+node_modules/
+portfolio.db
+portfolio.db-shm
+portfolio.db-wal
+*.db-shm
+*.db-wal
+.env
+build.js
+gen.js
+test.txt
+css1.txt
